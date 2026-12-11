@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Intervyu: savol va javoblar</title>
+<meta name="claude:search" content="Frontend intervyu tayyorgarligi: HTML, CSS, JavaScript va React bo‘yicha eng ko‘p so‘raladigan savollar va javoblar o‘zbek tilida. Savolni bossangiz javob ochiladi. Bulutdek yumshoq ranglar, nuqtali fon, qor yog‘ishi animatsiyasi, qidiruv va daraja bo‘yicha filtr bilan. AI Engineering bo‘limi ham bor. Flashcard yoki o‘quv varag‘iga o‘xshaydi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#e9f1fb;--dot:#b9cde6;--card:#fff;--text:#1d2b3f;--muted:#5a6b82;--line:#d5e2f2;--code:#eef3fa;
+--h:#f59e42;--c:#4f9cf9;--j:#e8b923;--r:#22b8cf;--a:#a78bfa}
+:root:not([data-theme="light"]){color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141c2b;--dot:#27344b;--card:#1d283a;--text:#e6edf8;--muted:#9fb0c8;--line:#2c3b54;--code:#16202f}}
+:root[data-theme="dark"]{--bg:#141c2b;--dot:#27344b;--card:#1d283a;--text:#e6edf8;--muted:#9fb0c8;--line:#2c3b54;--code:#16202f}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);line-height:1.6;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.5px,transparent 1.5px);background-size:22px 22px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{max-width:760px;margin:0 auto;padding:28px 18px 8px}
+h1{font-size:clamp(26px,6vw,38px);margin:0 0 6px;font-weight:800}
+.sub{margin:0;color:var(--muted)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:8px;overflow-x:auto;padding:10px 18px;max-width:760px;margin:0 auto}
+nav a{flex:none;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--text);text-decoration:none;font-weight:600;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--k);display:inline-block;flex:none}
+main{max-width:760px;margin:0 auto;padding:0 18px 48px}
+section{margin-top:26px}
+h2{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 12px}
+h2 .dot{width:16px;height:16px}
+details{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--k);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:14px 44px 14px 38px;font-weight:600;position:relative}
+.lv{display:inline-block;font-size:12px;font-weight:800;padding:1px 9px;border-radius:999px;margin-right:8px;vertical-align:1px;border:1px solid currentColor}
+.e{color:#1b8a4b;background:#dff5e8}.m{color:#9a6700;background:#fdf0c8}.h{color:#b42318;background:#fde4e1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .e{color:#6ee7a0;background:#16382a}:root:not([data-theme="light"]) .m{color:#f5d067;background:#3a3014}:root:not([data-theme="light"]) .h{color:#ff9d92;background:#3d1c1a}}
+:root[data-theme="dark"] .e{color:#6ee7a0;background:#16382a}:root[data-theme="dark"] .m{color:#f5d067;background:#3a3014}:root[data-theme="dark"] .h{color:#ff9d92;background:#3d1c1a}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";position:absolute;left:16px;top:23px;width:9px;height:9px;border-radius:50%;background:var(--k)}
+summary::after{content:"+";position:absolute;right:16px;top:10px;font-size:22px;line-height:1.2;color:var(--muted)}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:3px solid var(--k);outline-offset:2px;border-radius:12px}
+.a{margin:0 16px 14px;padding:12px 14px;background:color-mix(in srgb,var(--k) 14%,var(--card));border-radius:10px;border:1px dashed var(--k)}
+.a p{margin:0 0 6px}.a p:last-child{margin:0}
+code{background:var(--code);padding:1px 6px;border-radius:6px;font-size:.92em;word-break:break-word}
+pre{background:var(--code);padding:10px 12px;border-radius:8px;overflow-x:auto;margin:8px 0 0;font-size:14px}
+pre code{padding:0;background:none}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+#snowBtn{position:fixed;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);z-index:11;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:22px;cursor:pointer;line-height:1}
+#snowBtn[aria-pressed="false"]{opacity:.55}
+#snowBtn:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+footer{max-width:760px;margin:0 auto;padding:0 18px 32px;color:var(--muted);font-size:14px}
+header,nav,main,footer{max-width:860px}
+header{padding-top:20px}
+nav{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav a{transition:transform .15s,box-shadow .15s}
+nav a:hover{transform:translateY(-1px);box-shadow:0 4px 12px -6px var(--k)}
+nav a:focus-visible,.chip:focus-visible,#q:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.hero{border-radius:24px;padding:28px 24px;color:#fff;background:linear-gradient(135deg,#4f9cf9,#7b8cf5 55%,#a78bfa);box-shadow:0 14px 34px -14px rgba(79,156,249,.6)}
+.hero h1{color:#fff;margin:0 0 6px;letter-spacing:-.01em}
+.hero .sub{color:rgba(255,255,255,.92)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.stats span{background:rgba(255,255,255,.2);border-radius:999px;padding:3px 13px;font-weight:700;font-size:14px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+#q{flex:1 1 220px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+.chip{font:inherit;font-weight:700;font-size:14px;cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.chip[aria-pressed="true"]{background:var(--text);color:var(--card);border-color:var(--text)}
+#cnt{font-size:14px;font-weight:700;color:var(--muted);margin-left:auto}
+h2{padding-bottom:8px;border-bottom:2px dotted var(--k)}
+h2 .n{margin-left:auto;font-size:13px;font-weight:700;color:var(--muted)}
+details{box-shadow:0 1px 2px rgba(20,40,80,.07);transition:box-shadow .2s,transform .2s}
+details:hover{transform:translateX(2px)}
+details[open]{box-shadow:0 10px 24px -14px var(--k)}
+.a::before{content:"Javob";display:block;font-weight:800;font-size:13px;color:color-mix(in srgb,var(--k) 55%,var(--text));margin-bottom:4px}
+.a{line-height:1.65}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+@media (prefers-reduced-motion:reduce){details,nav a{transition:none}details:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="hero"><h1>Frontend va AI intervyu tayyorgarligi</h1><p class="sub">Savolni bosing, javob ochiladi. Oddiydan qiyinga qarab tayyorlaning.</p><div class="stats" id="stats"></div></div>
+<div class="tools"><input id="q" type="search" placeholder="Savol qidirish..." aria-label="Savol qidirish"><button class="chip" data-l="all" aria-pressed="true">Hammasi</button><button class="chip" data-l="e" aria-pressed="false">Oson</button><button class="chip" data-l="m" aria-pressed="false">O‘rta</button><button class="chip" data-l="h" aria-pressed="false">Qiyin</button><button class="chip" id="tg" type="button">Hammasini ochish</button><button class="chip" id="sb" type="button" aria-pressed="true">Qor: yoqilgan</button><span id="cnt" aria-live="polite"></span></div>
+</header>
+<nav>
+<a href="#html" style="--k:var(--h)"><span class="dot"></span>HTML</a>
+<a href="#css" style="--k:var(--c)"><span class="dot"></span>CSS</a>
+<a href="#js" style="--k:var(--j)"><span class="dot"></span>JavaScript</a>
+<a href="#react" style="--k:var(--r)"><span class="dot"></span>React</a>
+<a href="#ai" style="--k:var(--a)"><span class="dot"></span>AI Engineering</a>
+</nav>
+<main>
+
+<section id="html" style="--k:var(--h)">
+<h2><span class="dot"></span>HTML</h2>
+<details><summary><i class="lv e">Oson</i>Teg, element va atribut farqi nima?</summary><div class="a"><p><b>Teg:</b> <code>&lt;p&gt;</code> kabi belgi. <b>Element:</b> ochuvchi teg + kontent + yopuvchi teg. <b>Atribut:</b> elementga qo‘shimcha ma’lumot, masalan <code>href</code>, <code>src</code>, <code>class</code>.</p></div></details>
+<details><summary><i class="lv e">Oson</i><code>&lt;head&gt;</code> va <code>&lt;body&gt;</code> farqi nima?</summary><div class="a"><p><code>head</code>: sahifa haqidagi ma’lumot (title, meta, CSS havolasi), foydalanuvchiga ko‘rinmaydi. <code>body</code>: ko‘rinadigan hamma kontent.</p></div></details>
+<details><summary><i class="lv e">Oson</i><code>meta viewport</code> nima uchun kerak?</summary><div class="a"><p>Mobil qurilmada sahifa to‘g‘ri o‘lchamda ko‘rinishi uchun: <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code>. Busiz sayt kichrayib ko‘rinadi.</p></div></details>
+<details><summary>HTML nima va nima uchun kerak?</summary><div class="a"><p>HTML veb-sahifa tuzilmasini belgilaydigan belgilash tili. Sarlavha, matn, rasm, havola va formalarni tavsiflaydi. Bu dasturlash tili emas.</p></div></details>
+<details><summary>Semantik teglar nima? Misol keltiring.</summary><div class="a"><p>O‘z ma’nosini bildiruvchi teglar: <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>.</p><p>Ular SEO, accessibility va kod o‘qilishini yaxshilaydi. <code>&lt;div&gt;</code> hech qanday ma’no bermaydi.</p></div></details>
+<details><summary>Block, inline va inline-block farqi nima?</summary><div class="a"><p><b>Block:</b> yangi qatordan boshlanadi, width/height beriladi (<code>div</code>).</p><p><b>Inline:</b> qator ichida turadi, width/height ishlamaydi (<code>span</code>).</p><p><b>Inline-block:</b> qator ichida turadi, lekin width/height berish mumkin.</p></div></details>
+<details><summary><code>id</code> va <code>class</code> farqi nima?</summary><div class="a"><p><code>id</code> sahifada yagona bo‘ladi va bitta elementni belgilaydi. <code>class</code> ko‘p elementlarga berilishi mumkin.</p></div></details>
+<details><summary><code>async</code> va <code>defer</code> farqi nima?</summary><div class="a"><p>Ikkalasi ham skriptni HTML bilan parallel yuklaydi.</p><p><code>async</code>: yuklanishi bilan darhol bajariladi, tartib kafolatlanmaydi.</p><p><code>defer</code>: HTML to‘liq o‘qilgach, tartib bilan bajariladi.</p></div></details>
+<details><summary><code>&lt;!DOCTYPE html&gt;</code> nima uchun kerak?</summary><div class="a"><p>Brauzerga sahifa HTML5 standartida ekanini bildiradi va “quirks mode” oldini oladi.</p></div></details>
+<details><summary><code>alt</code> atributi nima uchun kerak?</summary><div class="a"><p>Rasm yuklanmasa matn ko‘rsatiladi, screen reader rasmni tushuntiradi, SEO uchun ham foydali.</p></div></details>
+<details><summary>Formada <code>label</code> va <code>input</code> qanday bog‘lanadi?</summary><div class="a"><p><code>&lt;label for="email"&gt;</code> va <code>&lt;input id="email"&gt;</code> orqali. Label bosilsa, input fokus oladi.</p></div></details>
+<details><summary><code>&lt;a&gt;</code> va <code>&lt;button&gt;</code> farqi nima?</summary><div class="a"><p><code>a</code>: boshqa sahifa yoki bo‘limga o‘tish uchun. <code>button</code>: amal bajarish uchun (forma yuborish, modal ochish).</p></div></details>
+<details><summary>localStorage, sessionStorage va cookie farqi nima?</summary><div class="a"><p><b>localStorage:</b> muddatsiz saqlanadi (~5MB).</p><p><b>sessionStorage:</b> tab yopilguncha saqlanadi.</p><p><b>cookie:</b> kichik (~4KB), har so‘rovda serverga ketadi, muddati belgilanadi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>SVG rangini o‘zgartiradigan atributlar qaysilar?</summary><div class="a"><p><code>fill</code>: shakl ichki rangi. <code>stroke</code>: chiziq rangi, <code>stroke-width</code>: qalinligi. <code>currentColor</code> berilsa, SVG matn (<code>color</code>) rangini oladi. Inline SVG’ni CSS bilan boshqarish mumkin, <code>&lt;img src="a.svg"&gt;</code> ni esa mumkin emas.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>SEO nima?</summary><div class="a"><p>Search Engine Optimization: saytni Google kabi qidiruv tizimlarida yuqoriroq chiqarish. Asosiylari: semantik HTML, to‘g‘ri <code>title</code> va <code>description</code>, tezlik, mobilga moslik, sifatli kontent, <code>sitemap.xml</code> va <code>robots.txt</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>SEO uchun kerak bo‘ladigan meta teglar qaysilar?</summary><div class="a"><p><code>&lt;title&gt;</code>, <code>meta name="description"</code>, <code>meta name="viewport"</code>, <code>meta charset</code>, <code>meta name="robots"</code>, <code>link rel="canonical"</code>, Open Graph (<code>og:title</code>, <code>og:image</code>) va <code>&lt;html lang="uz"&gt;</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Accessibility (a11y) nima? Google buni qanday tekshiradi?</summary><div class="a"><p>Saytni hamma, shu jumladan ko‘rish yoki harakat imkoniyati cheklangan odamlar ham ishlata olishi. Google Chrome’dagi <b>Lighthouse</b> Accessibility bahosini beradi. Asosiylari: <code>alt</code>, <code>label</code>, rang kontrasti (kamida 4.5:1), klaviatura bilan boshqarish, ko‘rinadigan focus, semantik teglar.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>ARIA nima va qachon ishlatiladi?</summary><div class="a"><p>Screen reader’ga qo‘shimcha ma’no beruvchi atributlar: <code>aria-label</code>, <code>role</code>, <code>aria-expanded</code>. Birinchi qoida: avval to‘g‘ri semantik teg ishlating (<code>button</code>), ARIA faqat yetishmaganda.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Brauzer sahifani qanday chizadi? (Critical Rendering Path)</summary><div class="a"><p>HTML dan DOM, CSS dan CSSOM quriladi. Ikkalasi birlashib Render Tree bo‘ladi. Keyin layout (o‘lcham va joy), paint (piksel chizish) va composite (qatlamlarni birlashtirish). CSS render’ni bloklaydi, oddiy <code>script</code> parsing’ni bloklaydi. Shuning uchun <code>defer</code> ishlatiladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Responsive rasmlar: <code>srcset</code> va <code>&lt;picture&gt;</code> nima?</summary><div class="a"><p><code>srcset</code> brauzerga ekran zichligi va kengligiga qarab mos rasmni tanlatadi, shu bilan trafik tejaladi. <code>&lt;picture&gt;</code> turli format (WebP/AVIF) yoki turli kadrlash (art direction) berish uchun. <code>loading="lazy"</code> rasmni kerak bo‘lganda yuklaydi.</p></div></details>
+</section>
+
+<section id="css" style="--k:var(--c)">
+<h2><span class="dot"></span>CSS</h2>
+<details><summary><i class="lv e">Oson</i>CSS nima?</summary><div class="a"><p>Cascading Style Sheets: HTML elementlarining ko‘rinishini (rang, shrift, joylashuv) belgilaydigan stil tili.</p></div></details>
+<details><summary><i class="lv e">Oson</i>CSS’ni HTML’ga qanday ulash mumkin?</summary><div class="a"><p><b>Inline:</b> <code>style="..."</code>. <b>Internal:</b> <code>&lt;style&gt;</code> tegi ichida. <b>External:</b> <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>. Eng yaxshisi external: kod qayta ishlatiladi va keshlanadi.</p></div></details>
+<details><summary><i class="lv e">Oson</i><code>margin</code> va <code>padding</code> farqi nima?</summary><div class="a"><p><code>padding</code>: element ichidagi bo‘shliq (border ichida). <code>margin</code>: element tashqarisidagi bo‘shliq (boshqa elementlar orasida).</p></div></details>
+<details><summary>Box model nima?</summary><div class="a"><p>Har element 4 qatlamdan iborat: content, padding, border, margin. <code>box-sizing: border-box</code> bo‘lsa, width ichiga padding va border ham kiradi.</p></div></details>
+<details><summary>Specificity (ustuvorlik) qanday ishlaydi?</summary><div class="a"><p>Kuchsizdan kuchliga: element, class/attribute/pseudo-class, id, inline style, <code>!important</code>. Teng bo‘lsa, keyin yozilgani ustun.</p></div></details>
+<details><summary><code>position</code> qiymatlari qanday?</summary><div class="a"><p><code>static</code> (standart), <code>relative</code> (o‘z joyiga nisbatan), <code>absolute</code> (eng yaqin positioned otaga nisbatan), <code>fixed</code> (viewport’ga nisbatan), <code>sticky</code> (scroll’ga qarab o‘zgaradi).</p></div></details>
+<details><summary>Flexbox nima?</summary><div class="a"><p>Bir o‘lchamli (qator yoki ustun) joylashtirish tizimi: <code>display:flex</code>, <code>flex-direction</code>, <code>justify-content</code> (asosiy o‘q), <code>align-items</code> (ko‘ndalang o‘q), <code>gap</code>, <code>flex-wrap</code>.</p></div></details>
+<details><summary>Grid va Flexbox farqi nima?</summary><div class="a"><p>Grid ikki o‘lchamli (qator va ustun birga). Flexbox bir o‘lchamli. Umumiy maket uchun Grid, elementlarni qatorda tekislash uchun Flexbox qulay.</p></div></details>
+<details><summary><code>display:none</code> va <code>visibility:hidden</code> farqi?</summary><div class="a"><p><code>display:none</code>: element joy egallamaydi. <code>visibility:hidden</code>: ko‘rinmaydi, lekin joyi saqlanadi.</p></div></details>
+<details><summary><code>em</code>, <code>rem</code>, <code>px</code>, <code>%</code>, <code>vh/vw</code> farqi?</summary><div class="a"><p><code>px</code> qat’iy. <code>em</code> ota shrifti’ga nisbatan. <code>rem</code> root (<code>html</code>) shriftiga nisbatan. <code>%</code> ota elementga nisbatan. <code>vh/vw</code> ekran o‘lchamiga nisbatan.</p></div></details>
+<details><summary>Media query nima?</summary><div class="a"><p>Ekran o‘lchamiga qarab stil berish: <code>@media (max-width: 768px) { ... }</code>. Odatda mobile-first yondashuv ishlatiladi.</p></div></details>
+<details><summary>Elementni markazga qanday qo‘yiladi?</summary><div class="a"><p>Flex: <code>display:flex; justify-content:center; align-items:center;</code></p><p>Grid: <code>display:grid; place-items:center;</code></p></div></details>
+<details><summary><code>z-index</code> qanday ishlaydi?</summary><div class="a"><p>Positioned elementlarning ustma-ust tartibini belgilaydi. Qiymat katta bo‘lsa, yuqorida ko‘rinadi. U stacking context ichida ishlaydi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>CSS’da <code>display</code> nechta holatga ega?</summary><div class="a"><p>Ko‘p (10 dan ortiq). Eng muhimlari: <code>block</code>, <code>inline</code>, <code>inline-block</code>, <code>flex</code>, <code>grid</code>, <code>none</code>, <code>table</code>, <code>contents</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Pseudo-class va pseudo-element farqi nima?</summary><div class="a"><p><b>Pseudo-class</b> (bitta <code>:</code>) element holatini bildiradi: <code>:hover</code>, <code>:focus</code>, <code>:nth-child()</code>. <b>Pseudo-element</b> (ikkita <code>::</code>) elementning qismini yoki qo‘shimcha kontentni bildiradi: <code>::before</code>, <code>::after</code>, <code>::first-line</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Animatsiya uchun <code>@keyframes</code> va sintaksisi</summary><div class="a"><pre><code>@keyframes fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.box { animation: fade 1s ease-in-out infinite; }</code></pre><p><code>animation: nom davomiylik timing-function takrorlash</code>. Bosqichlar uchun <code>0%</code>, <code>50%</code>, <code>100%</code> ishlatiladi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Responsive va adaptive farqi nima?</summary><div class="a"><p><b>Responsive:</b> maket oqib, har qanday ekranga silliq moslashadi (%, flex, grid, media query). <b>Adaptive:</b> bir necha qat’iy maket bor, ekran kengligiga qarab biri tanlanadi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Margin collapsing nima?</summary><div class="a"><p>Vertikal yo‘nalishda ikki blokning margin’lari qo‘shilmay, kattasiga tenglashib birlashadi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Reflow va repaint farqi nima? Tezlik uchun nima qilish kerak?</summary><div class="a"><p><b>Reflow:</b> o‘lcham yoki joy o‘zgarib, layout qayta hisoblanadi (qimmat). <b>Repaint:</b> faqat rang kabi ko‘rinish o‘zgaradi. Animatsiyada <code>transform</code> va <code>opacity</code> ishlating: ular reflow keltirmaydi va GPU’da bajariladi. <code>width/top/left</code> animatsiya qilmang.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Stacking context nima?</summary><div class="a"><p>Elementlar z o‘qi bo‘ylab joylashadigan alohida “qatlam guruhi”. <code>position</code> + <code>z-index</code>, <code>opacity&lt;1</code>, <code>transform</code> yangi context yaratadi. Shuning uchun <code>z-index:9999</code> ba’zan ishlamaydi: u ota context ichida qoladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Zamonaviy CSS: <code>clamp()</code>, container query, <code>:has()</code></summary><div class="a"><p><code>clamp(min, ideal, max)</code>: moslashuvchan o‘lcham, masalan <code>font-size: clamp(1rem, 2vw, 2rem)</code>. <b>Container query:</b> ekranga emas, ota konteyner o‘lchamiga qarab stil. <code>:has()</code>: ota elementni bola holatiga qarab tanlash.</p></div></details>
+</section>
+
+<section id="js" style="--k:var(--j)">
+<h2><span class="dot"></span>JavaScript</h2>
+<details><summary><i class="lv e">Oson</i>JavaScript nima?</summary><div class="a"><p>Veb-sahifalarni interaktiv qiladigan dasturlash tili. Brauzerda ishlaydi, Node.js bilan serverda ham ishlaydi. U dinamik turli, interpretatsiya qilinadi va bir oqimli.</p></div></details>
+<details><summary><i class="lv e">Oson</i>JavaScript’da qanday ma’lumot turlari bor?</summary><div class="a"><p>Primitive: <code>string</code>, <code>number</code>, <code>boolean</code>, <code>null</code>, <code>undefined</code>, <code>symbol</code>, <code>bigint</code>. Reference: <code>object</code> (array va function ham).</p></div></details>
+<details><summary><i class="lv e">Oson</i><code>null</code> va <code>undefined</code> farqi nima?</summary><div class="a"><p><code>undefined</code>: e’lon qilingan, lekin qiymat berilmagan. <code>null</code>: ataylab “bo‘sh” qo‘yilgan qiymat.</p></div></details>
+<details><summary><i class="lv e">Oson</i>DOM nima?</summary><div class="a"><p>Brauzerning HTML’dan yaratgan daraxtsimon obyekt modeli. JS orqali elementni topish, o‘zgartirish va hodisalarga ulash mumkin: <code>document.querySelector('.btn')</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Destructuring, spread va rest nima?</summary><div class="a"><p>Destructuring: <code>const {name, age} = user</code>. Spread: <code>[...arr]</code>, <code>{...obj}</code> (yoyish). Rest: <code>function f(...args)</code> (yig‘ish).</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Event bubbling va delegation nima?</summary><div class="a"><p>Hodisa ichki elementdan tashqariga ko‘tariladi (bubbling). Delegation: ko‘p bolalar uchun bitta handler’ni otaga qo‘yib, <code>event.target</code> bilan aniqlash.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Arrow function va oddiy function farqi nima?</summary><div class="a"><p>Arrow’da o‘z <code>this</code>, <code>arguments</code> yo‘q, <code>new</code> bilan chaqirib bo‘lmaydi. Sintaksisi qisqa.</p></div></details>
+<details><summary><code>var</code>, <code>let</code>, <code>const</code> farqi nima?</summary><div class="a"><p><code>var</code>: function scope, hoisting bor. <code>let</code>: block scope, qiymat o‘zgaradi. <code>const</code>: block scope, qayta tayinlab bo‘lmaydi (obyekt ichini o‘zgartirish mumkin).</p></div></details>
+<details><summary>Hoisting nima?</summary><div class="a"><p>E’lonlarning scope tepasiga “ko‘tarilishi”. <code>var</code> <code>undefined</code> bilan ko‘tariladi, <code>let/const</code> esa TDZ (Temporal Dead Zone) ichida bo‘ladi.</p></div></details>
+<details><summary><code>==</code> va <code>===</code> farqi nima?</summary><div class="a"><p><code>==</code> turni avtomatik o‘zgartirib solishtiradi. <code>===</code> tur va qiymatni qat’iy solishtiradi. Doim <code>===</code> ishlating.</p></div></details>
+<details><summary>Closure nima?</summary><div class="a"><p>Funksiyaning tashqi scope o‘zgaruvchilarini, tashqi funksiya tugagandan keyin ham eslab qolishi.</p><pre><code>function counter(){
+  let n = 0;
+  return () =&gt; ++n;
+}
+const inc = counter();
+inc(); // 1
+inc(); // 2</code></pre></div></details>
+<details><summary><code>this</code> nima?</summary><div class="a"><p>Funksiya qanday chaqirilganiga qarab o‘zgaradi. Obyekt metodida shu obyekt. Arrow function’da tashqi scope’dan oladi.</p></div></details>
+<details><summary><code>map</code>, <code>filter</code>, <code>reduce</code> farqi?</summary><div class="a"><p><code>map</code>: har elementni o‘zgartirib yangi massiv. <code>filter</code>: shartga mosini tanlaydi. <code>reduce</code>: massivni bitta qiymatga aylantiradi.</p><pre><code>[1,2,3].map(n =&gt; n*2)          // [2,4,6]
+[1,2,3,4].filter(n =&gt; n%2===0)  // [2,4]
+[1,2,3].reduce((s,n) =&gt; s+n, 0) // 6</code></pre></div></details>
+<details><summary>Promise nima?</summary><div class="a"><p>Asinxron operatsiya natijasi. Holatlari: <code>pending</code>, <code>fulfilled</code>, <code>rejected</code>. <code>.then()</code>, <code>.catch()</code>, <code>.finally()</code> bilan ishlatiladi.</p></div></details>
+<details><summary><code>async/await</code> nima?</summary><div class="a"><p>Promise bilan ishlash uchun qulay sintaksis. <code>await</code> natijani kutadi, xatoni <code>try/catch</code> bilan ushlaymiz.</p><pre><code>async function getUser(){
+  try {
+    const res = await fetch('/api/user');
+    return await res.json();
+  } catch (e) { console.error(e); }
+}</code></pre></div></details>
+<details><summary>Event Loop nima?</summary><div class="a"><p>JS bir oqimli. Call stack bo‘shaganda avval microtask (Promise), keyin macrotask (<code>setTimeout</code>, event) bajariladi.</p></div></details>
+<details><summary>Debounce va throttle farqi nima?</summary><div class="a"><p><b>Debounce:</b> oxirgi chaqiruvdan keyin kutib, bir marta bajaradi (qidiruv inputi).</p><p><b>Throttle:</b> belgilangan oraliqda ko‘pi bilan bir marta bajaradi (scroll).</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Funksiya turlari va hoisting’dagi farqi</summary><div class="a"><p><b>Function Declaration:</b> <code>function a(){}</code>, to‘liq hoisting qilinadi, e’londan oldin chaqirsa bo‘ladi. <b>Function Expression:</b> <code>const a = function(){}</code>, o‘zgaruvchi qoidasiga bo‘ysunadi (<code>let/const</code> bo‘lsa xato beradi). <b>Arrow:</b> <code>const a = () =&gt; {}</code>, hoisting xuddi expression kabi. Yana: IIFE, callback, <code>async</code>, generator.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Array metodlari</summary><div class="a"><p>Qo‘shish/o‘chirish: <code>push</code>, <code>pop</code>, <code>shift</code>, <code>unshift</code>, <code>splice</code> (asl massivni o‘zgartiradi). <code>slice</code> nusxa qaytaradi. Aylanish: <code>forEach</code>, <code>map</code>, <code>filter</code>, <code>reduce</code>. Qidirish: <code>find</code>, <code>findIndex</code>, <code>includes</code>, <code>some</code>, <code>every</code>. Boshqa: <code>sort</code>, <code>flat</code>, <code>join</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Object metodlari</summary><div class="a"><p><code>Object.keys()</code>, <code>Object.values()</code>, <code>Object.entries()</code>, <code>Object.assign()</code> (nusxalash/birlashtirish), <code>Object.freeze()</code> (o‘zgartirib bo‘lmaydi), <code>Object.fromEntries()</code>, <code>hasOwnProperty</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>JavaScript’da intervallar va farqi</summary><div class="a"><p><code>setTimeout</code>: bir marta, kechikib bajaradi (<code>clearTimeout</code>). <code>setInterval</code>: har N ms takrorlaydi (<code>clearInterval</code>). <code>requestAnimationFrame</code>: animatsiya uchun, brauzer chizishiga moslashgan (taxminan 60 marta/s).</p></div></details>
+<details><summary><i class="lv m">O‘rta</i><code>Promise.all</code>, <code>allSettled</code>, <code>race</code> farqi?</summary><div class="a"><p><code>all</code>: hammasi bajarilsa natijalar massivi, bittasi xato bersa darhol reject. <code>allSettled</code>: hammasini kutadi, har birining holatini beradi. <code>race</code>: birinchi tugagani natija bo‘ladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Quyidagi kod qaysi tartibda chiqaradi?</summary><div class="a"><pre><code>console.log(1);
+setTimeout(() =&gt; console.log(2), 0);
+Promise.resolve().then(() =&gt; console.log(3));
+console.log(4);</code></pre><p>Javob: <b>1, 4, 3, 2</b>. Avval sinxron kod, keyin microtask (Promise), oxirida macrotask (<code>setTimeout</code>).</p></div></details>
+<details><summary><i class="lv h">Qiyin</i><code>call</code>, <code>apply</code>, <code>bind</code> farqi nima?</summary><div class="a"><p>Uchalasi ham <code>this</code>’ni belgilaydi. <code>call(ctx, a, b)</code> darhol chaqiradi. <code>apply(ctx, [a, b])</code> argumentlar massivda. <code>bind(ctx)</code> yangi funksiya qaytaradi, keyin chaqiriladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Prototype zanjiri nima?</summary><div class="a"><p>Har obyektda <code>[[Prototype]]</code> havolasi bor. Xususiyat topilmasa, JS zanjir bo‘ylab yuqoriga qidiradi (<code>null</code> ga yetguncha). ES6 <code>class</code> shu mexanizm ustidagi qulay sintaksis.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Shallow va deep copy farqi nima?</summary><div class="a"><p>Shallow (<code>{...obj}</code>) faqat birinchi darajani nusxalaydi, ichki obyektlar bir xil havola bo‘lib qoladi. Deep copy hammasini nusxalaydi: <code>structuredClone(obj)</code>.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Memory leak qanday bo‘ladi va qanday oldini olinadi?</summary><div class="a"><p>Keraksiz obyektga havola qolib ketsa, garbage collector uni o‘chirmaydi. Sabablar: tozalanmagan <code>setInterval</code>, olib tashlanmagan event listener, global o‘zgaruvchilar, closure’da qolgan katta ma’lumot. Yechim: cleanup qilish, <code>removeEventListener</code>, <code>clearInterval</code>.</p></div></details>
+</section>
+
+<section id="react" style="--k:var(--r)">
+<h2><span class="dot"></span>React</h2>
+<details><summary><i class="lv e">Oson</i>React nima?</summary><div class="a"><p>Foydalanuvchi interfeysi yaratish uchun Meta tomonidan yaratilgan JavaScript kutubxonasi (framework emas). U komponentlarga asoslangan va deklarativ: “UI qanday ko‘rinishi kerak”ni yozasiz, React o‘zi yangilaydi.</p></div></details>
+<details><summary><i class="lv e">Oson</i>JSX nima?</summary><div class="a"><p>JS ichida HTML’ga o‘xshash yozish sintaksisi. Brauzer tushunmaydi, Babel uni <code>React.createElement</code> chaqiruvlariga aylantiradi. <code>class</code> o‘rniga <code>className</code> yoziladi.</p></div></details>
+<details><summary><i class="lv e">Oson</i>Komponent nima?</summary><div class="a"><p>UI’ning qayta ishlatiladigan bo‘lagi: JSX qaytaradigan funksiya. Nomi bosh harf bilan boshlanadi: <code>function Button(){ return &lt;button&gt;OK&lt;/button&gt; }</code>.</p></div></details>
+<details><summary><i class="lv e">Oson</i>Hook nima?</summary><div class="a"><p>Funksional komponentda state va lifecycle’dan foydalanish imkonini beruvchi funksiyalar: <code>useState</code>, <code>useEffect</code>. Faqat eng yuqori darajada va komponent ichida chaqiriladi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i><code>useRef</code> nima uchun ishlatiladi?</summary><div class="a"><p>DOM elementga murojaat qilish (<code>focus()</code>) yoki renderlar orasida qiymat saqlash uchun. <code>ref.current</code> o‘zgarsa, qayta render bo‘lmaydi.</p></div></details>
+<details><summary>Virtual DOM nima?</summary><div class="a"><p>Real DOM’ning xotiradagi yengil nusxasi. State o‘zgarsa, React eski va yangi nusxani solishtiradi va faqat o‘zgargan qismni real DOM’da yangilaydi.</p></div></details>
+<details><summary>Props va state farqi nima?</summary><div class="a"><p><b>Props:</b> ota komponentdan keladi, faqat o‘qiladi.</p><p><b>State:</b> komponentning ichki ma’lumoti. O‘zgarsa, komponent qayta render bo‘ladi.</p></div></details>
+<details><summary><code>useState</code> qanday ishlaydi?</summary><div class="a"><p><code>const [count, setCount] = useState(0);</code> qiymat va uni yangilovchi funksiyani beradi. Oldingi qiymatga bog‘liq bo‘lsa: <code>setCount(p =&gt; p + 1)</code>.</p></div></details>
+<details><summary><code>useEffect</code> va dependency array nima?</summary><div class="a"><p>Side effect’lar (API so‘rov, timer) uchun. <code>[]</code>: faqat birinchi renderdan keyin. <code>[x]</code>: <code>x</code> o‘zgarganda. Yozilmasa: har renderdan keyin. Qaytarilgan funksiya cleanup bo‘ladi.</p></div></details>
+<details><summary>Ro‘yxatda <code>key</code> nima uchun kerak?</summary><div class="a"><p>React elementlarni aniqlab, nima o‘zgarganini tez topishi uchun. Key yagona va barqaror bo‘lishi kerak (masalan <code>id</code>).</p></div></details>
+<details><summary>Controlled va uncontrolled komponent?</summary><div class="a"><p><b>Controlled:</b> input qiymati state orqali boshqariladi (<code>value</code> + <code>onChange</code>).</p><p><b>Uncontrolled:</b> qiymatni DOM saqlaydi, <code>ref</code> orqali o‘qiladi.</p></div></details>
+<details><summary><code>useMemo</code> va <code>useCallback</code> farqi?</summary><div class="a"><p><code>useMemo</code>: hisoblash natijasini keshlaydi. <code>useCallback</code>: funksiyaning o‘zini keshlaydi. Ortiqcha ishlatmang.</p></div></details>
+<details><summary>Props drilling nima va yechimi?</summary><div class="a"><p>Ma’lumotni oraliq komponentlar orqali ko‘p daraja pastga uzatish. Yechim: Context API, Redux Toolkit yoki Zustand.</p></div></details>
+<details><summary>Custom Hook nima?</summary><div class="a"><p><code>use</code> bilan boshlanadigan, boshqa Hook’larni ishlatadigan va mantiqni qayta ishlatish uchun yozilgan funksiya. Masalan: <code>useFetch</code>, <code>useLocalStorage</code>.</p></div></details>
+<details><summary>State’ni nega to‘g‘ridan-to‘g‘ri o‘zgartirib bo‘lmaydi?</summary><div class="a"><p>React o‘zgarishni havola (reference) bo‘yicha aniqlaydi. Mutatsiya havolani o‘zgartirmaydi, shuning uchun render bo‘lmaydi. Yangi nusxa yarating: <code>setItems([...items, item])</code>.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>React’ning ustunliklari qanday?</summary><div class="a"><p>Komponentlarni qayta ishlatish, Virtual DOM orqali tez yangilanish, bir tomonlama ma’lumot oqimi (kodni kuzatish oson), katta ekotizim (Router, Redux, Next.js) va katta hamjamiyat.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>React Hook’lari haqida gapirib bering</summary><div class="a"><p><code>useState</code> (state), <code>useEffect</code> (side effect), <code>useContext</code> (global ma’lumot), <code>useRef</code> (DOM/qiymat), <code>useMemo</code> va <code>useCallback</code> (keshlash), <code>useReducer</code> (murakkab state). Qoida: faqat eng yuqori darajada va komponent yoki custom Hook ichida chaqiriladi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Global state va local state farqi nima?</summary><div class="a"><p><b>Local state:</b> bitta komponent ichida (<code>useState</code>), masalan modal ochiq/yopiq. <b>Global state:</b> ko‘p komponentga kerak (foydalanuvchi, savat, tema), Context yoki Redux orqali. Avval local, kerak bo‘lsa global qiling.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>ReactDOM nima uchun kerak? Oddiy DOM’dan farqi?</summary><div class="a"><p>ReactDOM React komponentlarini brauzer DOM’iga ulaydi: <code>ReactDOM.createRoot(el).render(&lt;App/&gt;)</code>. Oddiy DOM’da elementni qo‘lda o‘zgartirasiz. React’da esa state o‘zgaradi, React Virtual DOM orqali faqat kerakli qismni yangilaydi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i><code>useState</code> va <code>useReducer</code> farqi nima?</summary><div class="a"><p><code>useState</code>: oddiy, mustaqil qiymatlar uchun. <code>useReducer</code>: murakkab yoki o‘zaro bog‘liq state uchun, mantiq bitta reducer funksiyada (<code>dispatch({type:'add'})</code>) va testlash oson.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i><code>Link</code> va <code>&lt;a&gt;</code> farqi nima?</summary><div class="a"><p><code>&lt;a&gt;</code> sahifani to‘liq qayta yuklaydi. React Router’dagi <code>&lt;Link to="/about"&gt;</code> sahifani yuklamasdan faqat kerakli komponentni almashtiradi (SPA), shuning uchun tezroq va state yo‘qolmaydi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Lifecycle nima?</summary><div class="a"><p>Komponent hayoti: <b>mount</b> (yaratilish), <b>update</b> (yangilanish), <b>unmount</b> (o‘chirilish). Class’da: <code>componentDidMount</code>, <code>componentDidUpdate</code>, <code>componentWillUnmount</code>. Hook’da hammasi <code>useEffect</code> orqali, cleanup funksiya unmount vazifasini bajaradi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i><code>useReducer</code> qachon kerak?</summary><div class="a"><p>State murakkab bo‘lganda yoki keyingi state oldingisiga bog‘liq bo‘lganda. <code>dispatch(action)</code> orqali reducer funksiyasi yangi state qaytaradi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Reconciliation qanday ishlaydi?</summary><div class="a"><p>React eski va yangi Virtual DOM daraxtini solishtiradi (diffing). Tur boshqacha bo‘lsa, subtree’ni qayta yaratadi. Ro‘yxatda <code>key</code> bo‘yicha mos elementni topadi. Shuning uchun key barqaror bo‘lishi kerak.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Komponent nega qayta render bo‘ladi va qanday kamaytiriladi?</summary><div class="a"><p>Sabablar: state o‘zgardi, ota komponent render bo‘ldi, context o‘zgardi. Yechim: <code>React.memo</code>, <code>useMemo</code>, <code>useCallback</code>, state’ni kerakli joyga yaqin saqlash, katta ro‘yxatlarga virtualizatsiya. Avval React Profiler bilan o‘lchang.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i><code>useEffect</code>’da stale closure va cheksiz sikl nima?</summary><div class="a"><p><b>Stale closure:</b> effekt eski state qiymatini “eslab” qoladi, chunki dependency array’da yo‘q. <b>Cheksiz sikl:</b> effekt ichida state o‘zgaradi va u dependency’da bo‘ladi, yoki har renderda yangi obyekt/funksiya yaratiladi. Yechim: to‘g‘ri dependency, funksional update (<code>setX(p =&gt; p+1)</code>), <code>useCallback</code>.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i><code>useEffect</code> va <code>useLayoutEffect</code> farqi nima?</summary><div class="a"><p><code>useEffect</code> brauzer chizgandan keyin ishlaydi. <code>useLayoutEffect</code> DOM yangilangandan keyin, chizishdan oldin sinxron ishlaydi (o‘lcham o‘lchash uchun, miltillashning oldini oladi). Odatda <code>useEffect</code> yetarli.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>CSR, SSR va Next.js nima?</summary><div class="a"><p><b>CSR:</b> sahifa brauzerda chiziladi (sekin birinchi yuklanish, SEO qiyin). <b>SSR:</b> HTML serverda tayyorlanadi (tez ko‘rinadi, SEO yaxshi). Next.js React ustidagi framework: routing, SSR, SSG va API route’lar beradi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Error Boundary nima?</summary><div class="a"><p>Bola komponentlardagi render xatolarini ushlab, butun ilova qulashi o‘rniga zaxira UI ko‘rsatadigan komponent. Hozircha faqat class komponent bilan yoziladi (<code>componentDidCatch</code>). Event handler va async xatolarni ushlamaydi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i><code>useSelector</code> nima?</summary><div class="a"><p>React-Redux Hook’i: store’dan kerakli qismni oladi, <code>const user = useSelector(s =&gt; s.auth.user)</code>. Tanlangan qiymat o‘zgarsa, komponent qayta render bo‘ladi. Faqat kerakli qismni tanlang, butun state’ni emas. Yozish uchun <code>useDispatch</code> ishlatiladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Redux Toolkit va redux-persist farqi nima?</summary><div class="a"><p><b>Redux Toolkit:</b> Redux’ni yozishni soddalashtiruvchi rasmiy vosita (<code>configureStore</code>, <code>createSlice</code>, <code>createAsyncThunk</code>). <b>redux-persist:</b> store’ni localStorage’ga saqlab, sahifa yangilanganda tiklaydi. Ular almashmaydi, birga ishlatiladi.</p></div></details>
+</section>
+
+<section id="ai" style="--k:var(--a)">
+<h2><span class="dot"></span>AI Engineering</h2>
+<details><summary><i class="lv e">Oson</i>LLM nima? Token, context window va temperature nima?</summary><div class="a"><p>LLM (Large Language Model): katta matn ma’lumotida o‘qitilgan, keyingi tokenni bashorat qiluvchi model. <b>Token:</b> so‘z bo‘lagi. <b>Context window:</b> model bir vaqtda ko‘ra oladigan matn hajmi. <b>Temperature:</b> javob tasodifiyligi (past: aniq, yuqori: ijodiy).</p></div></details>
+<details><summary><i class="lv e">Oson</i>Prompt engineering nima?</summary><div class="a"><p>Modelga aniq va to‘g‘ri ko‘rsatma yozish san’ati. Yaxshi prompt: rol, vazifa, kontekst, chiqish formati va misollar (few-shot) beradi. Noaniq prompt noaniq javob beradi.</p></div></details>
+<details><summary><i class="lv e">Oson</i>Nega Python va API bilan ishlash kerak?</summary><div class="a"><p>Python AI/ML kutubxonalari eng ko‘p til. API orqali modelga HTTP so‘rov yuborasiz (API key, JSON, <code>messages</code>), javobni olib ilovangizga ulaysiz. Frontend’da API key’ni ochiq qoldirmang, server orqali chaqiring.</p></div></details>
+<details><summary><i class="lv e">Oson</i>MD (Markdown) fayllar AI’da nima uchun kerak?</summary><div class="a"><p>Markdown oddiy va strukturali matn: sarlavha, ro‘yxat, kod bloki. LLM uni yaxshi tushunadi, shuning uchun instruksiya va xotira fayllari (<code>README.md</code>, <code>CLAUDE.md</code>) shu formatda yoziladi. Git bilan versiyalash ham oson.</p></div></details>
+<details><summary><i class="lv e">Oson</i>Big O nima? (Algoritmlar)</summary><div class="a"><p>Algoritm hajm oshganda qanchalik sekinlashishini ko‘rsatadi. <code>O(1)</code> doimiy, <code>O(log n)</code> binary search, <code>O(n)</code> bitta sikl, <code>O(n²)</code> ichma-ich sikl. Intervyuda kodingiz murakkabligini ayta olish muhim.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Machine Learning nima? Asosiy turlari?</summary><div class="a"><p>Kompyuter qoida yozilmasdan, ma’lumotdan o‘rganadi. <b>Supervised:</b> javobi bor ma’lumot (spam/spam emas). <b>Unsupervised:</b> javobsiz, klasterlash. <b>Reinforcement:</b> mukofot orqali. Xavf: overfitting (modelning ma’lumotni yodlab olishi).</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Context engineering va prompt engineering farqi nima?</summary><div class="a"><p>Prompt engineering: bitta ko‘rsatmani yaxshi yozish. Context engineering: modelga har qadamda to‘g‘ri ma’lumotni berish tizimi: instruksiya, qidirilgan hujjat, xotira, tool natijalari. Context window cheklangan, shuning uchun faqat kerakli narsani kiriting.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Embedding nima?</summary><div class="a"><p>Matnning ma’nosini ifodalovchi sonlar vektori. Ma’nosi yaqin matnlar vektori ham yaqin bo‘ladi (cosine similarity bilan o‘lchanadi). Semantik qidiruv va RAG’ning asosi. Vektorlar vector database’da saqlanadi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>RAG va CAG nima? Farqi nima?</summary><div class="a"><p><b>RAG:</b> savol kelganda tashqi bazadan tegishli bo‘laklarni qidirib (embedding bilan), prompt’ga qo‘shadi. Katta bazaga mos. <b>CAG:</b> hamma ma’lumot oldindan context’ga (kesh) yuklanadi, qidiruv yo‘q. Kichik, barqaror ma’lumotga mos va tezroq.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Tool calling nima?</summary><div class="a"><p>Model javob o‘rniga funksiyani chaqirishni so‘raydi (masalan ob-havo API). Siz funksiyani bajarib, natijani modelga qaytarasiz. Model o‘zi kodni ishlatmaydi, faqat nomi va argumentlarini beradi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>AI Agent nima?</summary><div class="a"><p>Maqsad berilgan, tool’lardan foydalanib, o‘zi qadam-baqadam ishlaydigan tizim. Sikl: o‘yla, tool chaqir, natijani ko‘r, maqsadga yetguncha takrorla. Oddiy chatbot faqat bitta javob beradi.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>MCP (Model Context Protocol) nima?</summary><div class="a"><p>AI ilovalarni tashqi tool va ma’lumot manbalariga (Gmail, Drive, GitHub) ulash uchun ochiq standart. Har bir servis uchun alohida integratsiya yozmasdan, MCP server orqali bir xil usulda ulanadi (“AI uchun USB-C”).</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>AI’da Memory nima? Qisqa va uzoq muddatli xotira farqi?</summary><div class="a"><p>Qisqa muddatli: joriy suhbat (context window). Uzoq muddatli: suhbatlar orasida saqlanadigan fakt va afzalliklar (fayl yoki bazada). Obsidian kabi Markdown bazalari ham shunday xotira bo‘lib xizmat qilishi mumkin.</p></div></details>
+<details><summary><i class="lv m">O‘rta</i>Skills nima?</summary><div class="a"><p>Agentga ma’lum vazifa (Word hujjat, PDF, hisobot) uchun yozilgan instruksiya va skriptlar papkasi. Kerak bo‘lganda yuklanadi, shuning uchun context band bo‘lmaydi va natija barqaror bo‘ladi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Agent Harness nima?</summary><div class="a"><p>Modelni o‘rab turgan tizim: agent sikli, tool’lar, ruxsatlar, context va xotirani boshqarish, xatolarni ushlash. Model “miya” bo‘lsa, harness “tana va qoidalar”. Yaxshi harness oddiy modelni ham ishonchli ishlatadi.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>Evals nima va nega kerak?</summary><div class="a"><p>AI tizim sifatini o‘lchash uchun test to‘plami: kirish, kutilgan natija, baholash (aniq tekshiruv yoki boshqa model hakamligida). Prompt yoki modelni o‘zgartirganda sifat tushib ketmaganini bilish uchun.</p></div></details>
+<details><summary><i class="lv h">Qiyin</i>RAG sifatini qanday oshirish mumkin?</summary><div class="a"><p>To‘g‘ri chunking (mantiqiy bo‘laklash), hybrid search (kalit so‘z + embedding), reranking, metadata filtri, manbaga havola berish. Natijani evals bilan o‘lchang, “his” bilan emas.</p></div></details>
+</section>
+
+</main>
+<footer>Savollar oddiydan qiyinga: <i class="lv e">Oson</i> <i class="lv m">O‘rta</i> <i class="lv h">Qiyin</i>. Qiyin savollarda javobni o‘z so‘zingiz bilan, misol bilan ayting.</footer>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="snowBtn" type="button" aria-pressed="true" aria-label="Qor animatsiyasini yoqish yoki o‘chirish" title="Qor">❄</button>
+<script>
+(function(){
+var cv=document.getElementById('snow'),btn=document.getElementById('snowBtn'),ctx=cv.getContext('2d');
+var flakes=[],on=!window.matchMedia('(prefers-reduced-motion: reduce)').matches,raf=0,W=0,H=0;
+function size(){var d=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);}
+function dark(){var t=document.documentElement.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;}
+function make(top){return{x:Math.random()*W,y:top?-10:Math.random()*H,r:1.5+Math.random()*3.5,v:.4+Math.random()*1.1,s:Math.random()*Math.PI*2,w:.5+Math.random()*1.2};}
+function init(){flakes=[];var n=Math.min(80,Math.round(W/12));for(var i=0;i<n;i++)flakes.push(make(false));}
+function draw(){
+ctx.clearRect(0,0,W,H);
+ctx.fillStyle=dark()?'rgba(235,242,255,.85)':'rgba(110,155,215,.75)';
+for(var i=0;i<flakes.length;i++){var f=flakes[i];f.s+=.015;f.y+=f.v;f.x+=Math.sin(f.s)*f.w;
+if(f.y>H+10||f.x<-10||f.x>W+10){flakes[i]=make(true);flakes[i].x=Math.random()*W;continue;}
+ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.2832);ctx.fill();}
+raf=requestAnimationFrame(draw);}
+function start(){if(!raf)raf=requestAnimationFrame(draw);}
+function stop(){cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,W,H);}
+function sync(){btn.setAttribute('aria-pressed',on?'true':'false');if(on)start();else stop();}
+btn.addEventListener('click',function(){on=!on;sync();});
+addEventListener('resize',function(){size();init();});
+size();init();sync();
+})();
+</script>
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+(function(){
+var ds=[].slice.call(document.querySelectorAll("details")),q=document.getElementById("q"),lvl="all";
+var easy=/^(HTML nima|Semantik|Block, inline|id va|<!DOCTYPE|alt |Box model|var|==|Virtual DOM|Props va|Media query)/,hard=/^(Event Loop|Debounce)/;
+ds.forEach(function(d){var s=d.querySelector("summary");if(!s.querySelector(".lv")){var t=s.textContent.trim(),k=hard.test(t)?"h":easy.test(t)?"e":"m",i=document.createElement("i");i.className="lv "+k;i.textContent={e:"Oson",m:"O\u2018rta",h:"Qiyin"}[k];s.insertBefore(i,s.firstChild)}});
+function lv(d){var l=d.querySelector(".lv");return l.classList.contains("e")?"e":l.classList.contains("m")?"m":"h"}
+var c={e:0,m:0,h:0};ds.forEach(function(d){c[lv(d)]++});
+document.getElementById("stats").innerHTML="<span>Jami "+ds.length+"</span><span>Oson "+c.e+"</span><span>O\u2018rta "+c.m+"</span><span>Qiyin "+c.h+"</span>";
+function apply(){var t=q.value.trim().toLowerCase(),n=0;
+ds.forEach(function(d){var ok=(lvl==="all"||lv(d)===lvl)&&(!t||d.textContent.toLowerCase().indexOf(t)>-1);d.hidden=!ok;if(ok)n++});
+document.querySelectorAll("main section").forEach(function(s){var v=[].slice.call(s.querySelectorAll("details")).filter(function(d){return !d.hidden}).length;s.hidden=!v;var h=s.querySelector("h2"),b=h.querySelector(".n");if(!b){b=document.createElement("span");b.className="n";h.appendChild(b)}b.textContent=v+" ta"});
+document.getElementById("cnt").textContent=n+" ta savol"}
+q.addEventListener("input",apply);
+document.querySelectorAll(".chip[data-l]").forEach(function(b){b.addEventListener("click",function(){lvl=b.dataset.l;document.querySelectorAll(".chip[data-l]").forEach(function(x){x.setAttribute("aria-pressed",x===b)});apply()})});
+var tg=document.getElementById("tg"),open=false;
+tg.addEventListener("click",function(){open=!open;ds.forEach(function(d){d.open=open});tg.textContent=open?"Hammasini yopish":"Hammasini ochish"});
+apply();
+var cv=document.getElementById("snow"),cx=cv.getContext("2d"),W,H,fl=[],on=!matchMedia("(prefers-reduced-motion: reduce)").matches,raf=0,sb=document.getElementById("sb");
+function size(){var r=window.devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0)}
+function dark(){var t=document.documentElement.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+function mk(){return{x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,v:Math.random()*.7+.3,s:Math.random()*6.28}}
+function init(){size();fl=[];for(var i=0,n=Math.min(90,Math.round(W/12));i<n;i++)fl.push(mk())}
+function draw(){cx.clearRect(0,0,W,H);cx.fillStyle=dark()?"rgba(255,255,255,.85)":"rgba(96,150,220,.55)";
+fl.forEach(function(f){f.y+=f.v;f.s+=.01;f.x+=Math.sin(f.s)*.4;if(f.y>H+5){f.y=-5;f.x=Math.random()*W}cx.beginPath();cx.arc(f.x,f.y,f.r,0,7);cx.fill()});
+raf=requestAnimationFrame(draw)}
+function set(v){on=v;sb.setAttribute("aria-pressed",v);sb.textContent=v?"Qor: yoqilgan":"Qor: o\u2018chiq";cancelAnimationFrame(raf);cx.clearRect(0,0,W,H);if(v)draw()}
+init();set(on);
+addEventListener("resize",function(){init();if(!on)cx.clearRect(0,0,W,H)});
+sb.addEventListener("click",function(){set(!on)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,814 @@
+[
+  {
+    "id": "html-1",
+    "topic": "HTML",
+    "level": "Oson",
+    "question": "Teg, element va atribut farqi nima?",
+    "answer": "Teg: <p> kabi belgi. Element: ochuvchi teg + kontent + yopuvchi teg. Atribut: elementga qo‘shimcha ma’lumot, masalan href , src , class ."
+  },
+  {
+    "id": "html-2",
+    "topic": "HTML",
+    "level": "Oson",
+    "question": "<head> va <body> farqi nima?",
+    "answer": "head : sahifa haqidagi ma’lumot (title, meta, CSS havolasi), foydalanuvchiga ko‘rinmaydi. body : ko‘rinadigan hamma kontent."
+  },
+  {
+    "id": "html-3",
+    "topic": "HTML",
+    "level": "Oson",
+    "question": "meta viewport nima uchun kerak?",
+    "answer": "Mobil qurilmada sahifa to‘g‘ri o‘lchamda ko‘rinishi uchun: <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> . Busiz sayt kichrayib ko‘rinadi."
+  },
+  {
+    "id": "html-4",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "HTML nima va nima uchun kerak?",
+    "answer": "HTML veb-sahifa tuzilmasini belgilaydigan belgilash tili. Sarlavha, matn, rasm, havola va formalarni tavsiflaydi. Bu dasturlash tili emas."
+  },
+  {
+    "id": "html-5",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "Semantik teglar nima? Misol keltiring.",
+    "answer": "O‘z ma’nosini bildiruvchi teglar: <header> , <nav> , <main> , <section> , <article> , <footer> . Ular SEO, accessibility va kod o‘qilishini yaxshilaydi. <div> hech qanday ma’no bermaydi."
+  },
+  {
+    "id": "html-6",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "Block, inline va inline-block farqi nima?",
+    "answer": "Block: yangi qatordan boshlanadi, width/height beriladi ( div ). Inline: qator ichida turadi, width/height ishlamaydi ( span ). Inline-block: qator ichida turadi, lekin width/height berish mumkin."
+  },
+  {
+    "id": "html-7",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "id va class farqi nima?",
+    "answer": "id sahifada yagona bo‘ladi va bitta elementni belgilaydi. class ko‘p elementlarga berilishi mumkin."
+  },
+  {
+    "id": "html-8",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "async va defer farqi nima?",
+    "answer": "Ikkalasi ham skriptni HTML bilan parallel yuklaydi. async : yuklanishi bilan darhol bajariladi, tartib kafolatlanmaydi. defer : HTML to‘liq o‘qilgach, tartib bilan bajariladi."
+  },
+  {
+    "id": "html-9",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "<!DOCTYPE html> nima uchun kerak?",
+    "answer": "Brauzerga sahifa HTML5 standartida ekanini bildiradi va “quirks mode” oldini oladi."
+  },
+  {
+    "id": "html-10",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "alt atributi nima uchun kerak?",
+    "answer": "Rasm yuklanmasa matn ko‘rsatiladi, screen reader rasmni tushuntiradi, SEO uchun ham foydali."
+  },
+  {
+    "id": "html-11",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "Formada label va input qanday bog‘lanadi?",
+    "answer": "<label for=\"email\"> va <input id=\"email\"> orqali. Label bosilsa, input fokus oladi."
+  },
+  {
+    "id": "html-12",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "<a> va <button> farqi nima?",
+    "answer": "a : boshqa sahifa yoki bo‘limga o‘tish uchun. button : amal bajarish uchun (forma yuborish, modal ochish)."
+  },
+  {
+    "id": "html-13",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "localStorage, sessionStorage va cookie farqi nima?",
+    "answer": "localStorage: muddatsiz saqlanadi (~5MB). sessionStorage: tab yopilguncha saqlanadi. cookie: kichik (~4KB), har so‘rovda serverga ketadi, muddati belgilanadi."
+  },
+  {
+    "id": "html-14",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "SVG rangini o‘zgartiradigan atributlar qaysilar?",
+    "answer": "fill : shakl ichki rangi. stroke : chiziq rangi, stroke-width : qalinligi. currentColor berilsa, SVG matn ( color ) rangini oladi. Inline SVG’ni CSS bilan boshqarish mumkin, <img src=\"a.svg\"> ni esa mumkin emas."
+  },
+  {
+    "id": "html-15",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "SEO nima?",
+    "answer": "Search Engine Optimization: saytni Google kabi qidiruv tizimlarida yuqoriroq chiqarish. Asosiylari: semantik HTML, to‘g‘ri title va description , tezlik, mobilga moslik, sifatli kontent, sitemap.xml va robots.txt ."
+  },
+  {
+    "id": "html-16",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "SEO uchun kerak bo‘ladigan meta teglar qaysilar?",
+    "answer": "<title> , meta name=\"description\" , meta name=\"viewport\" , meta charset , meta name=\"robots\" , link rel=\"canonical\" , Open Graph ( og:title , og:image ) va <html lang=\"uz\"> ."
+  },
+  {
+    "id": "html-17",
+    "topic": "HTML",
+    "level": "O‘rta",
+    "question": "Accessibility (a11y) nima? Google buni qanday tekshiradi?",
+    "answer": "Saytni hamma, shu jumladan ko‘rish yoki harakat imkoniyati cheklangan odamlar ham ishlata olishi. Google Chrome’dagi Lighthouse Accessibility bahosini beradi. Asosiylari: alt , label , rang kontrasti (kamida 4.5:1), klaviatura bilan boshqarish, ko‘rinadigan focus, semantik teglar."
+  },
+  {
+    "id": "html-18",
+    "topic": "HTML",
+    "level": "Qiyin",
+    "question": "ARIA nima va qachon ishlatiladi?",
+    "answer": "Screen reader’ga qo‘shimcha ma’no beruvchi atributlar: aria-label , role , aria-expanded . Birinchi qoida: avval to‘g‘ri semantik teg ishlating ( button ), ARIA faqat yetishmaganda."
+  },
+  {
+    "id": "html-19",
+    "topic": "HTML",
+    "level": "Qiyin",
+    "question": "Brauzer sahifani qanday chizadi? (Critical Rendering Path)",
+    "answer": "HTML dan DOM, CSS dan CSSOM quriladi. Ikkalasi birlashib Render Tree bo‘ladi. Keyin layout (o‘lcham va joy), paint (piksel chizish) va composite (qatlamlarni birlashtirish). CSS render’ni bloklaydi, oddiy script parsing’ni bloklaydi. Shuning uchun defer ishlatiladi."
+  },
+  {
+    "id": "html-20",
+    "topic": "HTML",
+    "level": "Qiyin",
+    "question": "Responsive rasmlar: srcset va <picture> nima?",
+    "answer": "srcset brauzerga ekran zichligi va kengligiga qarab mos rasmni tanlatadi, shu bilan trafik tejaladi. <picture> turli format (WebP/AVIF) yoki turli kadrlash (art direction) berish uchun. loading=\"lazy\" rasmni kerak bo‘lganda yuklaydi."
+  },
+  {
+    "id": "css-1",
+    "topic": "CSS",
+    "level": "Oson",
+    "question": "CSS nima?",
+    "answer": "Cascading Style Sheets: HTML elementlarining ko‘rinishini (rang, shrift, joylashuv) belgilaydigan stil tili."
+  },
+  {
+    "id": "css-2",
+    "topic": "CSS",
+    "level": "Oson",
+    "question": "CSS’ni HTML’ga qanday ulash mumkin?",
+    "answer": "Inline: style=\"...\" . Internal: <style> tegi ichida. External: <link rel=\"stylesheet\" href=\"style.css\"> . Eng yaxshisi external: kod qayta ishlatiladi va keshlanadi."
+  },
+  {
+    "id": "css-3",
+    "topic": "CSS",
+    "level": "Oson",
+    "question": "margin va padding farqi nima?",
+    "answer": "padding : element ichidagi bo‘shliq (border ichida). margin : element tashqarisidagi bo‘shliq (boshqa elementlar orasida)."
+  },
+  {
+    "id": "css-4",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Box model nima?",
+    "answer": "Har element 4 qatlamdan iborat: content, padding, border, margin. box-sizing: border-box bo‘lsa, width ichiga padding va border ham kiradi."
+  },
+  {
+    "id": "css-5",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Specificity (ustuvorlik) qanday ishlaydi?",
+    "answer": "Kuchsizdan kuchliga: element, class/attribute/pseudo-class, id, inline style, !important . Teng bo‘lsa, keyin yozilgani ustun."
+  },
+  {
+    "id": "css-6",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "position qiymatlari qanday?",
+    "answer": "static (standart), relative (o‘z joyiga nisbatan), absolute (eng yaqin positioned otaga nisbatan), fixed (viewport’ga nisbatan), sticky (scroll’ga qarab o‘zgaradi)."
+  },
+  {
+    "id": "css-7",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Flexbox nima?",
+    "answer": "Bir o‘lchamli (qator yoki ustun) joylashtirish tizimi: display:flex , flex-direction , justify-content (asosiy o‘q), align-items (ko‘ndalang o‘q), gap , flex-wrap ."
+  },
+  {
+    "id": "css-8",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Grid va Flexbox farqi nima?",
+    "answer": "Grid ikki o‘lchamli (qator va ustun birga). Flexbox bir o‘lchamli. Umumiy maket uchun Grid, elementlarni qatorda tekislash uchun Flexbox qulay."
+  },
+  {
+    "id": "css-9",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "display:none va visibility:hidden farqi?",
+    "answer": "display:none : element joy egallamaydi. visibility:hidden : ko‘rinmaydi, lekin joyi saqlanadi."
+  },
+  {
+    "id": "css-10",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "em , rem , px , % , vh/vw farqi?",
+    "answer": "px qat’iy. em ota shrifti’ga nisbatan. rem root ( html ) shriftiga nisbatan. % ota elementga nisbatan. vh/vw ekran o‘lchamiga nisbatan."
+  },
+  {
+    "id": "css-11",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Media query nima?",
+    "answer": "Ekran o‘lchamiga qarab stil berish: @media (max-width: 768px) { ... } . Odatda mobile-first yondashuv ishlatiladi."
+  },
+  {
+    "id": "css-12",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Elementni markazga qanday qo‘yiladi?",
+    "answer": "Flex: display:flex; justify-content:center; align-items:center; Grid: display:grid; place-items:center;"
+  },
+  {
+    "id": "css-13",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "z-index qanday ishlaydi?",
+    "answer": "Positioned elementlarning ustma-ust tartibini belgilaydi. Qiymat katta bo‘lsa, yuqorida ko‘rinadi. U stacking context ichida ishlaydi."
+  },
+  {
+    "id": "css-14",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "CSS’da display nechta holatga ega?",
+    "answer": "Ko‘p (10 dan ortiq). Eng muhimlari: block , inline , inline-block , flex , grid , none , table , contents ."
+  },
+  {
+    "id": "css-15",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Pseudo-class va pseudo-element farqi nima?",
+    "answer": "Pseudo-class (bitta : ) element holatini bildiradi: :hover , :focus , :nth-child() . Pseudo-element (ikkita :: ) elementning qismini yoki qo‘shimcha kontentni bildiradi: ::before , ::after , ::first-line ."
+  },
+  {
+    "id": "css-16",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Animatsiya uchun @keyframes va sintaksisi",
+    "answer": "@keyframes fade {\n  from { opacity: 0; }\n  to   { opacity: 1; }\n}\n.box { animation: fade 1s ease-in-out infinite; } animation: nom davomiylik timing-function takrorlash . Bosqichlar uchun 0% , 50% , 100% ishlatiladi."
+  },
+  {
+    "id": "css-17",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Responsive va adaptive farqi nima?",
+    "answer": "Responsive: maket oqib, har qanday ekranga silliq moslashadi (%, flex, grid, media query). Adaptive: bir necha qat’iy maket bor, ekran kengligiga qarab biri tanlanadi."
+  },
+  {
+    "id": "css-18",
+    "topic": "CSS",
+    "level": "O‘rta",
+    "question": "Margin collapsing nima?",
+    "answer": "Vertikal yo‘nalishda ikki blokning margin’lari qo‘shilmay, kattasiga tenglashib birlashadi."
+  },
+  {
+    "id": "css-19",
+    "topic": "CSS",
+    "level": "Qiyin",
+    "question": "Reflow va repaint farqi nima? Tezlik uchun nima qilish kerak?",
+    "answer": "Reflow: o‘lcham yoki joy o‘zgarib, layout qayta hisoblanadi (qimmat). Repaint: faqat rang kabi ko‘rinish o‘zgaradi. Animatsiyada transform va opacity ishlating: ular reflow keltirmaydi va GPU’da bajariladi. width/top/left animatsiya qilmang."
+  },
+  {
+    "id": "css-20",
+    "topic": "CSS",
+    "level": "Qiyin",
+    "question": "Stacking context nima?",
+    "answer": "Elementlar z o‘qi bo‘ylab joylashadigan alohida “qatlam guruhi”. position + z-index , opacity<1 , transform yangi context yaratadi. Shuning uchun z-index:9999 ba’zan ishlamaydi: u ota context ichida qoladi."
+  },
+  {
+    "id": "css-21",
+    "topic": "CSS",
+    "level": "Qiyin",
+    "question": "Zamonaviy CSS: clamp() , container query, :has()",
+    "answer": "clamp(min, ideal, max) : moslashuvchan o‘lcham, masalan font-size: clamp(1rem, 2vw, 2rem) . Container query: ekranga emas, ota konteyner o‘lchamiga qarab stil. :has() : ota elementni bola holatiga qarab tanlash."
+  },
+  {
+    "id": "js-1",
+    "topic": "JavaScript",
+    "level": "Oson",
+    "question": "JavaScript nima?",
+    "answer": "Veb-sahifalarni interaktiv qiladigan dasturlash tili. Brauzerda ishlaydi, Node.js bilan serverda ham ishlaydi. U dinamik turli, interpretatsiya qilinadi va bir oqimli."
+  },
+  {
+    "id": "js-2",
+    "topic": "JavaScript",
+    "level": "Oson",
+    "question": "JavaScript’da qanday ma’lumot turlari bor?",
+    "answer": "Primitive: string , number , boolean , null , undefined , symbol , bigint . Reference: object (array va function ham)."
+  },
+  {
+    "id": "js-3",
+    "topic": "JavaScript",
+    "level": "Oson",
+    "question": "null va undefined farqi nima?",
+    "answer": "undefined : e’lon qilingan, lekin qiymat berilmagan. null : ataylab “bo‘sh” qo‘yilgan qiymat."
+  },
+  {
+    "id": "js-4",
+    "topic": "JavaScript",
+    "level": "Oson",
+    "question": "DOM nima?",
+    "answer": "Brauzerning HTML’dan yaratgan daraxtsimon obyekt modeli. JS orqali elementni topish, o‘zgartirish va hodisalarga ulash mumkin: document.querySelector('.btn') ."
+  },
+  {
+    "id": "js-5",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Destructuring, spread va rest nima?",
+    "answer": "Destructuring: const {name, age} = user . Spread: [...arr] , {...obj} (yoyish). Rest: function f(...args) (yig‘ish)."
+  },
+  {
+    "id": "js-6",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Event bubbling va delegation nima?",
+    "answer": "Hodisa ichki elementdan tashqariga ko‘tariladi (bubbling). Delegation: ko‘p bolalar uchun bitta handler’ni otaga qo‘yib, event.target bilan aniqlash."
+  },
+  {
+    "id": "js-7",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Arrow function va oddiy function farqi nima?",
+    "answer": "Arrow’da o‘z this , arguments yo‘q, new bilan chaqirib bo‘lmaydi. Sintaksisi qisqa."
+  },
+  {
+    "id": "js-8",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "var , let , const farqi nima?",
+    "answer": "var : function scope, hoisting bor. let : block scope, qiymat o‘zgaradi. const : block scope, qayta tayinlab bo‘lmaydi (obyekt ichini o‘zgartirish mumkin)."
+  },
+  {
+    "id": "js-9",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Hoisting nima?",
+    "answer": "E’lonlarning scope tepasiga “ko‘tarilishi”. var undefined bilan ko‘tariladi, let/const esa TDZ (Temporal Dead Zone) ichida bo‘ladi."
+  },
+  {
+    "id": "js-10",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "== va === farqi nima?",
+    "answer": "== turni avtomatik o‘zgartirib solishtiradi. === tur va qiymatni qat’iy solishtiradi. Doim === ishlating."
+  },
+  {
+    "id": "js-11",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Closure nima?",
+    "answer": "Funksiyaning tashqi scope o‘zgaruvchilarini, tashqi funksiya tugagandan keyin ham eslab qolishi. function counter(){\n  let n = 0;\n  return () => ++n;\n}\nconst inc = counter();\ninc(); // 1\ninc(); // 2"
+  },
+  {
+    "id": "js-12",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "this nima?",
+    "answer": "Funksiya qanday chaqirilganiga qarab o‘zgaradi. Obyekt metodida shu obyekt. Arrow function’da tashqi scope’dan oladi."
+  },
+  {
+    "id": "js-13",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "map , filter , reduce farqi?",
+    "answer": "map : har elementni o‘zgartirib yangi massiv. filter : shartga mosini tanlaydi. reduce : massivni bitta qiymatga aylantiradi. [1,2,3].map(n => n*2)          // [2,4,6]\n[1,2,3,4].filter(n => n%2===0)  // [2,4]\n[1,2,3].reduce((s,n) => s+n, 0) // 6"
+  },
+  {
+    "id": "js-14",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Promise nima?",
+    "answer": "Asinxron operatsiya natijasi. Holatlari: pending , fulfilled , rejected . .then() , .catch() , .finally() bilan ishlatiladi."
+  },
+  {
+    "id": "js-15",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "async/await nima?",
+    "answer": "Promise bilan ishlash uchun qulay sintaksis. await natijani kutadi, xatoni try/catch bilan ushlaymiz. async function getUser(){\n  try {\n    const res = await fetch('/api/user');\n    return await res.json();\n  } catch (e) { console.error(e); }\n}"
+  },
+  {
+    "id": "js-16",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Event Loop nima?",
+    "answer": "JS bir oqimli. Call stack bo‘shaganda avval microtask (Promise), keyin macrotask ( setTimeout , event) bajariladi."
+  },
+  {
+    "id": "js-17",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Debounce va throttle farqi nima?",
+    "answer": "Debounce: oxirgi chaqiruvdan keyin kutib, bir marta bajaradi (qidiruv inputi). Throttle: belgilangan oraliqda ko‘pi bilan bir marta bajaradi (scroll)."
+  },
+  {
+    "id": "js-18",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Funksiya turlari va hoisting’dagi farqi",
+    "answer": "Function Declaration: function a(){} , to‘liq hoisting qilinadi, e’londan oldin chaqirsa bo‘ladi. Function Expression: const a = function(){} , o‘zgaruvchi qoidasiga bo‘ysunadi ( let/const bo‘lsa xato beradi). Arrow: const a = () => {} , hoisting xuddi expression kabi. Yana: IIFE, callback, async , generator."
+  },
+  {
+    "id": "js-19",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Array metodlari",
+    "answer": "Qo‘shish/o‘chirish: push , pop , shift , unshift , splice (asl massivni o‘zgartiradi). slice nusxa qaytaradi. Aylanish: forEach , map , filter , reduce . Qidirish: find , findIndex , includes , some , every . Boshqa: sort , flat , join ."
+  },
+  {
+    "id": "js-20",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Object metodlari",
+    "answer": "Object.keys() , Object.values() , Object.entries() , Object.assign() (nusxalash/birlashtirish), Object.freeze() (o‘zgartirib bo‘lmaydi), Object.fromEntries() , hasOwnProperty ."
+  },
+  {
+    "id": "js-21",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "JavaScript’da intervallar va farqi",
+    "answer": "setTimeout : bir marta, kechikib bajaradi ( clearTimeout ). setInterval : har N ms takrorlaydi ( clearInterval ). requestAnimationFrame : animatsiya uchun, brauzer chizishiga moslashgan (taxminan 60 marta/s)."
+  },
+  {
+    "id": "js-22",
+    "topic": "JavaScript",
+    "level": "O‘rta",
+    "question": "Promise.all , allSettled , race farqi?",
+    "answer": "all : hammasi bajarilsa natijalar massivi, bittasi xato bersa darhol reject. allSettled : hammasini kutadi, har birining holatini beradi. race : birinchi tugagani natija bo‘ladi."
+  },
+  {
+    "id": "js-23",
+    "topic": "JavaScript",
+    "level": "Qiyin",
+    "question": "Quyidagi kod qaysi tartibda chiqaradi?",
+    "answer": "console.log(1);\nsetTimeout(() => console.log(2), 0);\nPromise.resolve().then(() => console.log(3));\nconsole.log(4); Javob: 1, 4, 3, 2 . Avval sinxron kod, keyin microtask (Promise), oxirida macrotask ( setTimeout )."
+  },
+  {
+    "id": "js-24",
+    "topic": "JavaScript",
+    "level": "Qiyin",
+    "question": "call , apply , bind farqi nima?",
+    "answer": "Uchalasi ham this ’ni belgilaydi. call(ctx, a, b) darhol chaqiradi. apply(ctx, [a, b]) argumentlar massivda. bind(ctx) yangi funksiya qaytaradi, keyin chaqiriladi."
+  },
+  {
+    "id": "js-25",
+    "topic": "JavaScript",
+    "level": "Qiyin",
+    "question": "Prototype zanjiri nima?",
+    "answer": "Har obyektda [[Prototype]] havolasi bor. Xususiyat topilmasa, JS zanjir bo‘ylab yuqoriga qidiradi ( null ga yetguncha). ES6 class shu mexanizm ustidagi qulay sintaksis."
+  },
+  {
+    "id": "js-26",
+    "topic": "JavaScript",
+    "level": "Qiyin",
+    "question": "Shallow va deep copy farqi nima?",
+    "answer": "Shallow ( {...obj} ) faqat birinchi darajani nusxalaydi, ichki obyektlar bir xil havola bo‘lib qoladi. Deep copy hammasini nusxalaydi: structuredClone(obj) ."
+  },
+  {
+    "id": "js-27",
+    "topic": "JavaScript",
+    "level": "Qiyin",
+    "question": "Memory leak qanday bo‘ladi va qanday oldini olinadi?",
+    "answer": "Keraksiz obyektga havola qolib ketsa, garbage collector uni o‘chirmaydi. Sabablar: tozalanmagan setInterval , olib tashlanmagan event listener, global o‘zgaruvchilar, closure’da qolgan katta ma’lumot. Yechim: cleanup qilish, removeEventListener , clearInterval ."
+  },
+  {
+    "id": "react-1",
+    "topic": "React",
+    "level": "Oson",
+    "question": "React nima?",
+    "answer": "Foydalanuvchi interfeysi yaratish uchun Meta tomonidan yaratilgan JavaScript kutubxonasi (framework emas). U komponentlarga asoslangan va deklarativ: “UI qanday ko‘rinishi kerak”ni yozasiz, React o‘zi yangilaydi."
+  },
+  {
+    "id": "react-2",
+    "topic": "React",
+    "level": "Oson",
+    "question": "JSX nima?",
+    "answer": "JS ichida HTML’ga o‘xshash yozish sintaksisi. Brauzer tushunmaydi, Babel uni React.createElement chaqiruvlariga aylantiradi. class o‘rniga className yoziladi."
+  },
+  {
+    "id": "react-3",
+    "topic": "React",
+    "level": "Oson",
+    "question": "Komponent nima?",
+    "answer": "UI’ning qayta ishlatiladigan bo‘lagi: JSX qaytaradigan funksiya. Nomi bosh harf bilan boshlanadi: function Button(){ return <button>OK</button> } ."
+  },
+  {
+    "id": "react-4",
+    "topic": "React",
+    "level": "Oson",
+    "question": "Hook nima?",
+    "answer": "Funksional komponentda state va lifecycle’dan foydalanish imkonini beruvchi funksiyalar: useState , useEffect . Faqat eng yuqori darajada va komponent ichida chaqiriladi."
+  },
+  {
+    "id": "react-5",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useRef nima uchun ishlatiladi?",
+    "answer": "DOM elementga murojaat qilish ( focus() ) yoki renderlar orasida qiymat saqlash uchun. ref.current o‘zgarsa, qayta render bo‘lmaydi."
+  },
+  {
+    "id": "react-6",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Virtual DOM nima?",
+    "answer": "Real DOM’ning xotiradagi yengil nusxasi. State o‘zgarsa, React eski va yangi nusxani solishtiradi va faqat o‘zgargan qismni real DOM’da yangilaydi."
+  },
+  {
+    "id": "react-7",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Props va state farqi nima?",
+    "answer": "Props: ota komponentdan keladi, faqat o‘qiladi. State: komponentning ichki ma’lumoti. O‘zgarsa, komponent qayta render bo‘ladi."
+  },
+  {
+    "id": "react-8",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useState qanday ishlaydi?",
+    "answer": "const [count, setCount] = useState(0); qiymat va uni yangilovchi funksiyani beradi. Oldingi qiymatga bog‘liq bo‘lsa: setCount(p => p + 1) ."
+  },
+  {
+    "id": "react-9",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useEffect va dependency array nima?",
+    "answer": "Side effect’lar (API so‘rov, timer) uchun. [] : faqat birinchi renderdan keyin. [x] : x o‘zgarganda. Yozilmasa: har renderdan keyin. Qaytarilgan funksiya cleanup bo‘ladi."
+  },
+  {
+    "id": "react-10",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Ro‘yxatda key nima uchun kerak?",
+    "answer": "React elementlarni aniqlab, nima o‘zgarganini tez topishi uchun. Key yagona va barqaror bo‘lishi kerak (masalan id )."
+  },
+  {
+    "id": "react-11",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Controlled va uncontrolled komponent?",
+    "answer": "Controlled: input qiymati state orqali boshqariladi ( value + onChange ). Uncontrolled: qiymatni DOM saqlaydi, ref orqali o‘qiladi."
+  },
+  {
+    "id": "react-12",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useMemo va useCallback farqi?",
+    "answer": "useMemo : hisoblash natijasini keshlaydi. useCallback : funksiyaning o‘zini keshlaydi. Ortiqcha ishlatmang."
+  },
+  {
+    "id": "react-13",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Props drilling nima va yechimi?",
+    "answer": "Ma’lumotni oraliq komponentlar orqali ko‘p daraja pastga uzatish. Yechim: Context API, Redux Toolkit yoki Zustand."
+  },
+  {
+    "id": "react-14",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Custom Hook nima?",
+    "answer": "use bilan boshlanadigan, boshqa Hook’larni ishlatadigan va mantiqni qayta ishlatish uchun yozilgan funksiya. Masalan: useFetch , useLocalStorage ."
+  },
+  {
+    "id": "react-15",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "State’ni nega to‘g‘ridan-to‘g‘ri o‘zgartirib bo‘lmaydi?",
+    "answer": "React o‘zgarishni havola (reference) bo‘yicha aniqlaydi. Mutatsiya havolani o‘zgartirmaydi, shuning uchun render bo‘lmaydi. Yangi nusxa yarating: setItems([...items, item]) ."
+  },
+  {
+    "id": "react-16",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "React’ning ustunliklari qanday?",
+    "answer": "Komponentlarni qayta ishlatish, Virtual DOM orqali tez yangilanish, bir tomonlama ma’lumot oqimi (kodni kuzatish oson), katta ekotizim (Router, Redux, Next.js) va katta hamjamiyat."
+  },
+  {
+    "id": "react-17",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "React Hook’lari haqida gapirib bering",
+    "answer": "useState (state), useEffect (side effect), useContext (global ma’lumot), useRef (DOM/qiymat), useMemo va useCallback (keshlash), useReducer (murakkab state). Qoida: faqat eng yuqori darajada va komponent yoki custom Hook ichida chaqiriladi."
+  },
+  {
+    "id": "react-18",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Global state va local state farqi nima?",
+    "answer": "Local state: bitta komponent ichida ( useState ), masalan modal ochiq/yopiq. Global state: ko‘p komponentga kerak (foydalanuvchi, savat, tema), Context yoki Redux orqali. Avval local, kerak bo‘lsa global qiling."
+  },
+  {
+    "id": "react-19",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "ReactDOM nima uchun kerak? Oddiy DOM’dan farqi?",
+    "answer": "ReactDOM React komponentlarini brauzer DOM’iga ulaydi: ReactDOM.createRoot(el).render(<App/>) . Oddiy DOM’da elementni qo‘lda o‘zgartirasiz. React’da esa state o‘zgaradi, React Virtual DOM orqali faqat kerakli qismni yangilaydi."
+  },
+  {
+    "id": "react-20",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useState va useReducer farqi nima?",
+    "answer": "useState : oddiy, mustaqil qiymatlar uchun. useReducer : murakkab yoki o‘zaro bog‘liq state uchun, mantiq bitta reducer funksiyada ( dispatch({type:'add'}) ) va testlash oson."
+  },
+  {
+    "id": "react-21",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Link va <a> farqi nima?",
+    "answer": "<a> sahifani to‘liq qayta yuklaydi. React Router’dagi <Link to=\"/about\"> sahifani yuklamasdan faqat kerakli komponentni almashtiradi (SPA), shuning uchun tezroq va state yo‘qolmaydi."
+  },
+  {
+    "id": "react-22",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "Lifecycle nima?",
+    "answer": "Komponent hayoti: mount (yaratilish), update (yangilanish), unmount (o‘chirilish). Class’da: componentDidMount , componentDidUpdate , componentWillUnmount . Hook’da hammasi useEffect orqali, cleanup funksiya unmount vazifasini bajaradi."
+  },
+  {
+    "id": "react-23",
+    "topic": "React",
+    "level": "O‘rta",
+    "question": "useReducer qachon kerak?",
+    "answer": "State murakkab bo‘lganda yoki keyingi state oldingisiga bog‘liq bo‘lganda. dispatch(action) orqali reducer funksiyasi yangi state qaytaradi."
+  },
+  {
+    "id": "react-24",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "Reconciliation qanday ishlaydi?",
+    "answer": "React eski va yangi Virtual DOM daraxtini solishtiradi (diffing). Tur boshqacha bo‘lsa, subtree’ni qayta yaratadi. Ro‘yxatda key bo‘yicha mos elementni topadi. Shuning uchun key barqaror bo‘lishi kerak."
+  },
+  {
+    "id": "react-25",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "Komponent nega qayta render bo‘ladi va qanday kamaytiriladi?",
+    "answer": "Sabablar: state o‘zgardi, ota komponent render bo‘ldi, context o‘zgardi. Yechim: React.memo , useMemo , useCallback , state’ni kerakli joyga yaqin saqlash, katta ro‘yxatlarga virtualizatsiya. Avval React Profiler bilan o‘lchang."
+  },
+  {
+    "id": "react-26",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "useEffect ’da stale closure va cheksiz sikl nima?",
+    "answer": "Stale closure: effekt eski state qiymatini “eslab” qoladi, chunki dependency array’da yo‘q. Cheksiz sikl: effekt ichida state o‘zgaradi va u dependency’da bo‘ladi, yoki har renderda yangi obyekt/funksiya yaratiladi. Yechim: to‘g‘ri dependency, funksional update ( setX(p => p+1) ), useCallback ."
+  },
+  {
+    "id": "react-27",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "useEffect va useLayoutEffect farqi nima?",
+    "answer": "useEffect brauzer chizgandan keyin ishlaydi. useLayoutEffect DOM yangilangandan keyin, chizishdan oldin sinxron ishlaydi (o‘lcham o‘lchash uchun, miltillashning oldini oladi). Odatda useEffect yetarli."
+  },
+  {
+    "id": "react-28",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "CSR, SSR va Next.js nima?",
+    "answer": "CSR: sahifa brauzerda chiziladi (sekin birinchi yuklanish, SEO qiyin). SSR: HTML serverda tayyorlanadi (tez ko‘rinadi, SEO yaxshi). Next.js React ustidagi framework: routing, SSR, SSG va API route’lar beradi."
+  },
+  {
+    "id": "react-29",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "Error Boundary nima?",
+    "answer": "Bola komponentlardagi render xatolarini ushlab, butun ilova qulashi o‘rniga zaxira UI ko‘rsatadigan komponent. Hozircha faqat class komponent bilan yoziladi ( componentDidCatch ). Event handler va async xatolarni ushlamaydi."
+  },
+  {
+    "id": "react-30",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "useSelector nima?",
+    "answer": "React-Redux Hook’i: store’dan kerakli qismni oladi, const user = useSelector(s => s.auth.user) . Tanlangan qiymat o‘zgarsa, komponent qayta render bo‘ladi. Faqat kerakli qismni tanlang, butun state’ni emas. Yozish uchun useDispatch ishlatiladi."
+  },
+  {
+    "id": "react-31",
+    "topic": "React",
+    "level": "Qiyin",
+    "question": "Redux Toolkit va redux-persist farqi nima?",
+    "answer": "Redux Toolkit: Redux’ni yozishni soddalashtiruvchi rasmiy vosita ( configureStore , createSlice , createAsyncThunk ). redux-persist: store’ni localStorage’ga saqlab, sahifa yangilanganda tiklaydi. Ular almashmaydi, birga ishlatiladi."
+  },
+  {
+    "id": "ai-1",
+    "topic": "AI Engineering",
+    "level": "Oson",
+    "question": "LLM nima? Token, context window va temperature nima?",
+    "answer": "LLM (Large Language Model): katta matn ma’lumotida o‘qitilgan, keyingi tokenni bashorat qiluvchi model. Token: so‘z bo‘lagi. Context window: model bir vaqtda ko‘ra oladigan matn hajmi. Temperature: javob tasodifiyligi (past: aniq, yuqori: ijodiy)."
+  },
+  {
+    "id": "ai-2",
+    "topic": "AI Engineering",
+    "level": "Oson",
+    "question": "Prompt engineering nima?",
+    "answer": "Modelga aniq va to‘g‘ri ko‘rsatma yozish san’ati. Yaxshi prompt: rol, vazifa, kontekst, chiqish formati va misollar (few-shot) beradi. Noaniq prompt noaniq javob beradi."
+  },
+  {
+    "id": "ai-3",
+    "topic": "AI Engineering",
+    "level": "Oson",
+    "question": "Nega Python va API bilan ishlash kerak?",
+    "answer": "Python AI/ML kutubxonalari eng ko‘p til. API orqali modelga HTTP so‘rov yuborasiz (API key, JSON, messages ), javobni olib ilovangizga ulaysiz. Frontend’da API key’ni ochiq qoldirmang, server orqali chaqiring."
+  },
+  {
+    "id": "ai-4",
+    "topic": "AI Engineering",
+    "level": "Oson",
+    "question": "MD (Markdown) fayllar AI’da nima uchun kerak?",
+    "answer": "Markdown oddiy va strukturali matn: sarlavha, ro‘yxat, kod bloki. LLM uni yaxshi tushunadi, shuning uchun instruksiya va xotira fayllari ( README.md , CLAUDE.md ) shu formatda yoziladi. Git bilan versiyalash ham oson."
+  },
+  {
+    "id": "ai-5",
+    "topic": "AI Engineering",
+    "level": "Oson",
+    "question": "Big O nima? (Algoritmlar)",
+    "answer": "Algoritm hajm oshganda qanchalik sekinlashishini ko‘rsatadi. O(1) doimiy, O(log n) binary search, O(n) bitta sikl, O(n²) ichma-ich sikl. Intervyuda kodingiz murakkabligini ayta olish muhim."
+  },
+  {
+    "id": "ai-6",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "Machine Learning nima? Asosiy turlari?",
+    "answer": "Kompyuter qoida yozilmasdan, ma’lumotdan o‘rganadi. Supervised: javobi bor ma’lumot (spam/spam emas). Unsupervised: javobsiz, klasterlash. Reinforcement: mukofot orqali. Xavf: overfitting (modelning ma’lumotni yodlab olishi)."
+  },
+  {
+    "id": "ai-7",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "Context engineering va prompt engineering farqi nima?",
+    "answer": "Prompt engineering: bitta ko‘rsatmani yaxshi yozish. Context engineering: modelga har qadamda to‘g‘ri ma’lumotni berish tizimi: instruksiya, qidirilgan hujjat, xotira, tool natijalari. Context window cheklangan, shuning uchun faqat kerakli narsani kiriting."
+  },
+  {
+    "id": "ai-8",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "Embedding nima?",
+    "answer": "Matnning ma’nosini ifodalovchi sonlar vektori. Ma’nosi yaqin matnlar vektori ham yaqin bo‘ladi (cosine similarity bilan o‘lchanadi). Semantik qidiruv va RAG’ning asosi. Vektorlar vector database’da saqlanadi."
+  },
+  {
+    "id": "ai-9",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "RAG va CAG nima? Farqi nima?",
+    "answer": "RAG: savol kelganda tashqi bazadan tegishli bo‘laklarni qidirib (embedding bilan), prompt’ga qo‘shadi. Katta bazaga mos. CAG: hamma ma’lumot oldindan context’ga (kesh) yuklanadi, qidiruv yo‘q. Kichik, barqaror ma’lumotga mos va tezroq."
+  },
+  {
+    "id": "ai-10",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "Tool calling nima?",
+    "answer": "Model javob o‘rniga funksiyani chaqirishni so‘raydi (masalan ob-havo API). Siz funksiyani bajarib, natijani modelga qaytarasiz. Model o‘zi kodni ishlatmaydi, faqat nomi va argumentlarini beradi."
+  },
+  {
+    "id": "ai-11",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "AI Agent nima?",
+    "answer": "Maqsad berilgan, tool’lardan foydalanib, o‘zi qadam-baqadam ishlaydigan tizim. Sikl: o‘yla, tool chaqir, natijani ko‘r, maqsadga yetguncha takrorla. Oddiy chatbot faqat bitta javob beradi."
+  },
+  {
+    "id": "ai-12",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "MCP (Model Context Protocol) nima?",
+    "answer": "AI ilovalarni tashqi tool va ma’lumot manbalariga (Gmail, Drive, GitHub) ulash uchun ochiq standart. Har bir servis uchun alohida integratsiya yozmasdan, MCP server orqali bir xil usulda ulanadi (“AI uchun USB-C”)."
+  },
+  {
+    "id": "ai-13",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "AI’da Memory nima? Qisqa va uzoq muddatli xotira farqi?",
+    "answer": "Qisqa muddatli: joriy suhbat (context window). Uzoq muddatli: suhbatlar orasida saqlanadigan fakt va afzalliklar (fayl yoki bazada). Obsidian kabi Markdown bazalari ham shunday xotira bo‘lib xizmat qilishi mumkin."
+  },
+  {
+    "id": "ai-14",
+    "topic": "AI Engineering",
+    "level": "O‘rta",
+    "question": "Skills nima?",
+    "answer": "Agentga ma’lum vazifa (Word hujjat, PDF, hisobot) uchun yozilgan instruksiya va skriptlar papkasi. Kerak bo‘lganda yuklanadi, shuning uchun context band bo‘lmaydi va natija barqaror bo‘ladi."
+  },
+  {
+    "id": "ai-15",
+    "topic": "AI Engineering",
+    "level": "Qiyin",
+    "question": "Agent Harness nima?",
+    "answer": "Modelni o‘rab turgan tizim: agent sikli, tool’lar, ruxsatlar, context va xotirani boshqarish, xatolarni ushlash. Model “miya” bo‘lsa, harness “tana va qoidalar”. Yaxshi harness oddiy modelni ham ishonchli ishlatadi."
+  },
+  {
+    "id": "ai-16",
+    "topic": "AI Engineering",
+    "level": "Qiyin",
+    "question": "Evals nima va nega kerak?",
+    "answer": "AI tizim sifatini o‘lchash uchun test to‘plami: kirish, kutilgan natija, baholash (aniq tekshiruv yoki boshqa model hakamligida). Prompt yoki modelni o‘zgartirganda sifat tushib ketmaganini bilish uchun."
+  },
+  {
+    "id": "ai-17",
+    "topic": "AI Engineering",
+    "level": "Qiyin",
+    "question": "RAG sifatini qanday oshirish mumkin?",
+    "answer": "To‘g‘ri chunking (mantiqiy bo‘laklash), hybrid search (kalit so‘z + embedding), reranking, metadata filtri, manbaga havola berish. Natijani evals bilan o‘lchang, “his” bilan emas."
+  }
+]
